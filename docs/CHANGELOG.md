@@ -2,3 +2,5 @@
 
 - one
 - two
+- owner
+- outsider
